@@ -1,0 +1,3 @@
+Welcome to the JavaTutorial wiki!
+
+To compile code, simply download the Eclipse Photon Java IDE, and click the Run button while one the NumbersGame file to compile and run. To export into runnable jar, Go to File > Export, and select Runnable Jar File. Then select your export destination and Launch configuration, and select Extract required libraries into generated JAR. Then click finish, and a runnable JAR file will be created in the spot you specified.
